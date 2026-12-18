@@ -1423,6 +1423,10 @@ html { scroll-behavior : smooth; }
     .landing-page .footer .inner-footer .footer-partner { padding : 10px 20px 25px; }
     .landing-page .footer .inner-footer .footer-partner img.logo-cic { height : auto !important; width : 100%; max-width : 340px; }
 }
+
+/* Ancre « Le concert » : arrive sur le filet au-dessus du visuel et de la bio */
+.landing-page #concert { scroll-margin-top : 140px; }
+@media (max-width : 768px) { .landing-page #concert { scroll-margin-top : 94px; } }
 </style>
 
 </head>
@@ -1458,11 +1462,11 @@ html { scroll-behavior : smooth; }
 <a class="button-block button-orange" href="https://billetterie.lefestival.eu/selection/event/date?productId=10230156885440" target="_blank">Je réserve mes places en avant-première</a>
 </div>
 </section>
-<section class="concert-section" id="concert">
+<section class="concert-section">
 <div class="concert-info-intro">
 <div class="hh-guirlande"><img alt="" src="ressources/guirlande-notes.webp"></div>
 <p class="intro-text"><strong>Il y a des concerts qui entrent dans l’histoire.</strong><br/>Pour la première fois à Montpellier, assistez au concert d’une légende du jazz.</p>
-<div class="separator hh-sep-bas"></div>
+<div class="separator hh-sep-bas" id="concert"></div>
 </div>
 <div class="concert-content k-layout">
 <div class="col concert-image" style="position: relative">
